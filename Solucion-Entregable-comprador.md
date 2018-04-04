@@ -1,4 +1,4 @@
-# A continuación se muestra la solución al entregablle de problema Comprador
+## Solución
 
 ```
 CREATE TABLE comprador
