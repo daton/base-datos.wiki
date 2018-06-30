@@ -5,3 +5,9 @@ y se guarda igual que una tabla, una secuencia y procedimiento almacenado.
 La función de un disparador o trigger es de dos tipos:
 * Validar
 * Automatizar
+
+
+<br>
+Ademas los disparadores se dividen en otros dos grandes grupos:
+* De tipo DDL
+* De tipo DML
