@@ -8,6 +8,10 @@ La función de un disparador o trigger es de dos tipos:
 
 
 <br>
-Ademas los disparadores se dividen en otros dos grandes grupos:
+Ademas los disparadores se dividen en otros dos grandes grupos:<br>
 * De tipo DDL
 * De tipo DML
+<br>
+DDL son de tipo descriptivo
+<br>
+DML son de tipo manipulador de datos.
